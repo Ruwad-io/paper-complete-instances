@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/complete-instances. This repository is kept as a read-only archive.
+
 # Satisfiability on the lines of F_p^k is governed by the cap-set exponent
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
